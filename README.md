@@ -121,3 +121,8 @@ X-Api-Key: 328BF438A89EEB2E35473C6C3C1FC7D059C9839D466B45F364FDB1FC14E32655
     }
 }
 ```
+
+## 🎥 Відео приклади роботи з API
+
+- [Отримання даних пристрою (GET-запит)](https://youtu.be/your_device_data_video)
+- [Генерація API-ключа (POST-запит)](https://youtu.be/your_api_key_video)
