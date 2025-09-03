@@ -154,7 +154,7 @@ Authorization: Bearer <JWT_TOKEN>
 }
 ```
 
-**Приклад відповіді (200 Created)**
+**Приклад відповіді (201 Created)**
 ```json
 {
     "apiKey": "1DF16610EFC548F811C443D7613152A16C7CBCCC835B0E806F21573ADC3369A6"
