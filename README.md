@@ -41,7 +41,7 @@
 
 **Приклад запиту:**
 ```http
-GET https://energy-portal.com.ua/api/external/data/device?ManualID=00078754&StartDate=2025-02-11&EndDate=2025-02-13
+GET https://backend.energy-portal.com.ua/api/external/data/device?ManualID=00078754&StartDate=2025-02-11&EndDate=2025-02-13
 X-Api-Key: 328BF438A89EEB2E35473C6C3C1FC7D059C9839D466B45F364FDB1FC14E32655
 ```
 
